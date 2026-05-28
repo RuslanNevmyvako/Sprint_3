@@ -50,7 +50,7 @@ class OnlineSalesRegisterCollector:
         total = []
 
         for item in self.__name_items:
-            if self.__tax_rate(item) == 20:
+            if self.__tax_rate[item] == 20:
                 twenty_percent_tax.append(item)
                 total.append(self.__item_price[item])
 
@@ -66,7 +66,7 @@ class OnlineSalesRegisterCollector:
         total = []
 
         for item in self.__name_items:
-            if self.__tax_rate(item) == 10:
+            if self.__tax_rate[item] == 10:
                 ten_percent_tax.append(item)
                 total.append(self.__item_price[item])
 
